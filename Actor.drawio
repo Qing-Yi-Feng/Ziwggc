@@ -1,0 +1,63 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="第 1 页" id="_4BNOqWanfekURu7S96o">
+    <mxGraphModel dx="718" dy="432" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2336" pageHeight="1654" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="IG3cea4dTopdyUQ_HpsM-1" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="DVUI" vertex="1">
+          <mxGeometry height="375" width="100" x="1335" y="158" as="geometry" />
+        </mxCell>
+        <mxCell id="IG3cea4dTopdyUQ_HpsM-2" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="串口" vertex="1">
+          <mxGeometry height="372" width="100" x="1454" y="158" as="geometry" />
+        </mxCell>
+        <mxCell id="IG3cea4dTopdyUQ_HpsM-4" edge="1" parent="1" source="IG3cea4dTopdyUQ_HpsM-1" style="endArrow=open;startArrow=none;endFill=0;startFill=0;endSize=8;html=1;verticalAlign=bottom;labelBackgroundColor=none;strokeWidth=1;rounded=0;shadow=0;strokeColor=default;align=center;fontFamily=Times New Roman;fontSize=11;fontColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.501;exitY=0.3;exitDx=0;exitDy=0;exitPerimeter=0;" target="IG3cea4dTopdyUQ_HpsM-2" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="1385.5" y="258" as="sourcePoint" />
+            <mxPoint x="1504.5" y="258" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IG3cea4dTopdyUQ_HpsM-8" connectable="0" parent="IG3cea4dTopdyUQ_HpsM-4" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontFamily=Times New Roman;labelBackgroundColor=none;defaultLabelBackgroundColor=page;labelPadding=0 4;labelPlacement=auto;" value="点击打开" vertex="1">
+          <mxGeometry relative="1" x="-0.0336" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IG3cea4dTopdyUQ_HpsM-5" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="USB" vertex="1">
+          <mxGeometry height="375" width="100" x="1221" y="158" as="geometry" />
+        </mxCell>
+        <mxCell id="IG3cea4dTopdyUQ_HpsM-9" edge="1" parent="1" style="endArrow=open;startArrow=none;endFill=0;startFill=0;endSize=8;html=1;verticalAlign=bottom;labelBackgroundColor=none;strokeWidth=1;rounded=0;shadow=0;strokeColor=default;align=center;fontFamily=Times New Roman;fontSize=11;fontColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.501;exitY=0.3;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="1385" y="311" as="sourcePoint" />
+            <mxPoint x="1504" y="311" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IG3cea4dTopdyUQ_HpsM-10" connectable="0" parent="IG3cea4dTopdyUQ_HpsM-9" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontFamily=Times New Roman;labelBackgroundColor=none;defaultLabelBackgroundColor=page;labelPadding=0 4;labelPlacement=auto;" value="点击关闭" vertex="1">
+          <mxGeometry relative="1" x="-0.0336" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IG3cea4dTopdyUQ_HpsM-11" edge="1" parent="1" style="endArrow=open;startArrow=none;endFill=0;startFill=0;endSize=8;html=1;verticalAlign=bottom;labelBackgroundColor=none;strokeWidth=1;rounded=0;shadow=0;strokeColor=default;align=center;fontFamily=Times New Roman;fontSize=11;fontColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.501;exitY=0.3;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="1386" y="349" as="sourcePoint" />
+            <mxPoint x="1505" y="349" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IG3cea4dTopdyUQ_HpsM-12" connectable="0" parent="IG3cea4dTopdyUQ_HpsM-11" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontFamily=Times New Roman;labelBackgroundColor=none;defaultLabelBackgroundColor=page;labelPadding=0 4;labelPlacement=auto;" value="点击发送" vertex="1">
+          <mxGeometry relative="1" x="-0.0336" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IG3cea4dTopdyUQ_HpsM-13" edge="1" parent="1" style="endArrow=open;startArrow=none;endFill=0;startFill=0;endSize=8;html=1;verticalAlign=bottom;labelBackgroundColor=none;strokeWidth=1;rounded=0;shadow=0;strokeColor=default;align=center;fontFamily=Times New Roman;fontSize=11;fontColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.501;exitY=0.3;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="1386" y="382" as="sourcePoint" />
+            <mxPoint x="1505" y="382" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IG3cea4dTopdyUQ_HpsM-14" connectable="0" parent="IG3cea4dTopdyUQ_HpsM-13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontFamily=Times New Roman;labelBackgroundColor=none;defaultLabelBackgroundColor=page;labelPadding=0 4;labelPlacement=auto;" value="点击" vertex="1">
+          <mxGeometry relative="1" x="-0.0336" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
