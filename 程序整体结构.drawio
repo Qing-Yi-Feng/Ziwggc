@@ -1,0 +1,138 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="第 1 页" id="4NTq0qPjCe5zsDBcOMB7">
+    <mxGraphModel dx="1809" dy="792" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="3300" pageHeight="2339" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="TNMPZ67nZ9r9dvLWPpr4-29" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="105" width="258" x="-183" y="375.7" as="geometry" />
+        </mxCell>
+        <mxCell id="TNMPZ67nZ9r9dvLWPpr4-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="六轴惯性测量单元" vertex="1">
+          <mxGeometry height="70" width="120" x="-168" y="393.2" as="geometry" />
+        </mxCell>
+        <mxCell id="TNMPZ67nZ9r9dvLWPpr4-2" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="三轴磁力计" vertex="1">
+          <mxGeometry height="50" width="50" x="12" y="403.2" as="geometry" />
+        </mxCell>
+        <mxCell id="TNMPZ67nZ9r9dvLWPpr4-5" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;shadow=0;sketch=0;strokeColor=default;strokeWidth=2;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=1;entryY=0.25;entryDx=0;entryDy=0;exitX=0;exitY=0.25;exitDx=0;exitDy=0;endFill=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="12" y="428.2" as="sourcePoint" />
+            <mxPoint x="-48" y="428.2" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TNMPZ67nZ9r9dvLWPpr4-6" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;shadow=0;sketch=0;strokeColor=default;strokeWidth=2;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=1;entryY=0.25;entryDx=0;entryDy=0;exitX=0;exitY=0.25;exitDx=0;exitDy=0;endFill=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="12" y="443.2" as="sourcePoint" />
+            <mxPoint x="-48" y="443.2" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TNMPZ67nZ9r9dvLWPpr4-7" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;rounded=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="170" width="170" x="323" y="364" as="geometry" />
+        </mxCell>
+        <mxCell id="TNMPZ67nZ9r9dvLWPpr4-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="I2C" vertex="1">
+          <mxGeometry height="20" width="140" x="338" y="382.7" as="geometry" />
+        </mxCell>
+        <mxCell id="TNMPZ67nZ9r9dvLWPpr4-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="ESKF算法" vertex="1">
+          <mxGeometry height="50" width="78" x="338" y="462.70000000000005" as="geometry" />
+        </mxCell>
+        <mxCell id="TNMPZ67nZ9r9dvLWPpr4-18" edge="1" parent="1" source="TNMPZ67nZ9r9dvLWPpr4-52" style="edgeStyle=none;curved=1;rounded=0;sketch=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;shadow=0;strokeColor=default;strokeWidth=2;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=classic;endSize=8;" target="TNMPZ67nZ9r9dvLWPpr4-16">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="274.4000000000001" y="698.4791746905089" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TNMPZ67nZ9r9dvLWPpr4-35" connectable="0" parent="TNMPZ67nZ9r9dvLWPpr4-18" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="文件系统访问" vertex="1">
+          <mxGeometry relative="1" x="-0.1477" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TNMPZ67nZ9r9dvLWPpr4-16" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#7AA116;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.file_system;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="56.15" width="60" x="452" y="661.12" as="geometry" />
+        </mxCell>
+        <mxCell id="TNMPZ67nZ9r9dvLWPpr4-22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="主控板" vertex="1">
+          <mxGeometry height="30" width="60" x="382" y="538" as="geometry" />
+        </mxCell>
+        <mxCell id="TNMPZ67nZ9r9dvLWPpr4-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="USART" vertex="1">
+          <mxGeometry height="105" width="50" x="428" y="407.7" as="geometry" />
+        </mxCell>
+        <mxCell id="TNMPZ67nZ9r9dvLWPpr4-25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="FPU" vertex="1">
+          <mxGeometry height="50" width="78" x="338" y="407.7" as="geometry" />
+        </mxCell>
+        <mxCell id="TNMPZ67nZ9r9dvLWPpr4-27" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;shadow=0;sketch=0;strokeColor=default;strokeWidth=2;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=1;entryY=0.25;entryDx=0;entryDy=0;exitX=0;exitY=0.25;exitDx=0;exitDy=0;endFill=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="12" y="413.2" as="sourcePoint" />
+            <mxPoint x="-48" y="413.2" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TNMPZ67nZ9r9dvLWPpr4-32" edge="1" parent="1" source="TNMPZ67nZ9r9dvLWPpr4-29" style="endArrow=classic;html=1;rounded=0;shadow=0;sketch=0;strokeColor=default;strokeWidth=2;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=-0.002;entryY=0.382;entryDx=0;entryDy=0;startArrow=classic;startFill=1;" target="TNMPZ67nZ9r9dvLWPpr4-7" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="226.56" y="359.44" as="sourcePoint" />
+            <mxPoint x="229" y="459" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TNMPZ67nZ9r9dvLWPpr4-37" connectable="0" parent="TNMPZ67nZ9r9dvLWPpr4-32" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="I2C协议" vertex="1">
+          <mxGeometry relative="1" x="-0.0055" y="3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TNMPZ67nZ9r9dvLWPpr4-38" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;shadow=0;sketch=0;strokeColor=default;strokeWidth=2;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="342.2" y="539.2" as="sourcePoint" />
+            <mxPoint x="268.2748466257667" y="619" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TNMPZ67nZ9r9dvLWPpr4-39" connectable="0" parent="TNMPZ67nZ9r9dvLWPpr4-38" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="串口通信协议" vertex="1">
+          <mxGeometry relative="1" x="-0.0619" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TNMPZ67nZ9r9dvLWPpr4-40" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/management_governance/Metrics.svg;points=[[0.5,1,0],[0.003,0.571,0],[0.979,0.5,0],[0.975,0.035,0],[0.975,0.992,0],[0.025,0.99,0],[0.266,0.223,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="68" width="64" x="-152" y="655.19" as="geometry" />
+        </mxCell>
+        <mxCell id="TNMPZ67nZ9r9dvLWPpr4-41" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;shadow=0;sketch=0;strokeColor=default;strokeWidth=2;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0.979;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.004;exitY=0.377;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="108.99560000000004" y="689.5628" as="sourcePoint" />
+            <mxPoint x="-87.01400000000005" y="688.83" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TNMPZ67nZ9r9dvLWPpr4-42" connectable="0" parent="TNMPZ67nZ9r9dvLWPpr4-41" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="交互级图表绘制" vertex="1">
+          <mxGeometry relative="1" x="-0.1395" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TNMPZ67nZ9r9dvLWPpr4-43" parent="1" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=https://icons.diagrams.net/icon-cache1/Outline_icons-2638/Hand-516.svg;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="90.2" width="90.2" x="-183" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="TNMPZ67nZ9r9dvLWPpr4-44" edge="1" parent="1" source="TNMPZ67nZ9r9dvLWPpr4-43" style="endArrow=classic;html=1;rounded=0;shadow=0;sketch=0;strokeColor=default;strokeWidth=2;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="TNMPZ67nZ9r9dvLWPpr4-29" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="-299.67" y="486" />
+            </Array>
+            <mxPoint x="-233" y="466" as="sourcePoint" />
+            <mxPoint x="-183" y="416" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TNMPZ67nZ9r9dvLWPpr4-45" connectable="0" parent="TNMPZ67nZ9r9dvLWPpr4-44" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="旋转操作" vertex="1">
+          <mxGeometry relative="1" x="-0.3263" y="-27" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TNMPZ67nZ9r9dvLWPpr4-46" parent="1" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=https://icons.diagrams.net/icon-cache1/Iconoir_Vol_1-2338/axes-804.svg;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="90.2" width="90.2" x="-31" y="831" as="geometry" />
+        </mxCell>
+        <mxCell id="TNMPZ67nZ9r9dvLWPpr4-47" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;shadow=0;sketch=0;strokeColor=default;strokeWidth=2;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" target="TNMPZ67nZ9r9dvLWPpr4-46" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="108" y="771.5378194758978" as="sourcePoint" />
+            <mxPoint x="161" y="776" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TNMPZ67nZ9r9dvLWPpr4-50" connectable="0" parent="TNMPZ67nZ9r9dvLWPpr4-47" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="3D姿态显示" vertex="1">
+          <mxGeometry relative="1" x="-0.1114" y="3" as="geometry">
+            <mxPoint x="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TNMPZ67nZ9r9dvLWPpr4-52" parent="1" style="sketch=0;verticalLabelPosition=bottom;sketch=0;aspect=fixed;html=1;verticalAlign=top;strokeColor=none;fillColor=#000000;align=center;outlineConnect=0;pointerEvents=1;shape=mxgraph.citrix2.windows_and_linux_virtualized_apps;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="134.36" width="170" x="110" y="634.16" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
